@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+h4 {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Income and Expenses sections */
+.input-group {
+    background-color: #e8e8e8;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.input-group input {
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 13px;
+    width: 200px;
+    background-color: #fff;
+}
+
+/* Expense category boxes inside Monthly Expenses */
+.expense-category,
+.expensive-category {
+    background-color: #fff;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    padding: 14px;
+    margin-bottom: 10px;
+}
+
+.expense-category input,
+.expensive-category input {
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 13px;
+    width: 180px;
+    background-color: #fff;
+    margin-right: 6px;
+    margin-bottom: 8px;
+}
+
+/* Savings Goal section */
+.savings-goal {
+    background-color: #ddeeff;
+    border: 1px solid #c0d8f0;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.savings-goal input {
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 13px;
+    width: 200px;
+    background-color: #fff;
+    margin-right: 6px;
+}
+
+.savings-goal p {
+    font-size: 13px;
+    margin-top: 8px;
+    color: #333;
+}
+
+/* Summary sections */
+.summary,
+.yearly-summary {
+    background-color: #e8e8e8;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.summary p,
+.yearly-summary p {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* All green buttons */
+button {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 3px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+button:hover {
+    background-color: #43a047;
+}
